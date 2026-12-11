@@ -10,4 +10,4 @@ image: "/crs_banner/music332.jpg"
 featured: true
 ---
 
-Taught by [Laura Gray](https://uwaterloo.ca/music/people-profiles/laura-gray).
+Taught by [Laura Gray](https://uwaterloo.ca/music/profiles/laura-j-gray).

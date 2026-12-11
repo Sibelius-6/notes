@@ -20,5 +20,5 @@ He said he wouldn't fail you like other faculties... and yes! He didn't. I got a
 
 I examined Brahms' *A German Requiem*, especially the 4th movement, which is melodic. 
 
-[Here](https://uwaterloo.ca/music/sites/ca.music/files/uploads/files/mus_255_w18_-_k._hull_-_accessible.pdf) is the outline posted on the website. The notes above is generated from the fall 2020 version, taught by [Dr. Gray](https://uwaterloo.ca/grebel/people-profiles/laura-j-gray).
+[Here](https://web.archive.org/web/20191016125318/https://uwaterloo.ca/music/sites/ca.music/files/uploads/files/mus_255_w18_-_k._hull_-_accessible.pdf) is the outline posted on the website. The notes above is generated from the fall 2020 version, taught by [Dr. Gray](https://uwaterloo.ca/grebel/people-profiles/laura-j-gray).
 

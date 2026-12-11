@@ -9,7 +9,7 @@ latex: /pdf/1195/amath353_final.pdf
 image: "/crs_banner/pde.jpg"
 ---
 
-Taught by a [PhD graduate, Giuseppe](https://uwaterloo.ca/applied-mathematics/about/people/gsellaro) who just graduated.
+Taught by a PhD graduate, Giuseppe, who just graduated.
 
 He tried his best to make the course better: group discussion on midterms and so on. But final was hard because of tons of solving PDEs... Maybe should make the participation as the bonus.
 

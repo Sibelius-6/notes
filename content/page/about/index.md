@@ -40,11 +40,11 @@ readingTime: false
 
 &ldquo;When I don't have time to watch MUSIC 140 lectures, I just read through your notes.&rdquo; <br> &mdash;  <cite>Bella</cite>
 
-&ldquo;Someone buy this man a beer!&rdquo; from PMATH 334 piazza <br> &mdash;  <cite>[Tomáš Vávra](http://kmlinux.fjfi.cvut.cz/~vavrato5/)</cite>
+&ldquo;Someone buy this man a beer!&rdquo; from PMATH 334 piazza <br> &mdash;  <cite>Tomáš Vávra</cite>
 
 &ldquo;Woah... Your CS 479 notes have some nice diagrams.&rdquo;<br> &mdash;  <cite>[Cameron](https://hextical.github.io/)</cite>
 
-&ldquo;I read through some of your notes (particularly the CS 146 one) and I thought that they're really well made!&rdquo;<br> &mdash;  <cite>[Laith](https://aquabeam.me/)</cite>
+&ldquo;I read through some of your notes (particularly the CS 146 one) and I thought that they're really well made!&rdquo;<br> &mdash;  <cite>Laith</cite>
 
 &ldquo;Your CO 456 notes have been very helpful.&rdquo;<br> &mdash;  <cite>Samka</cite>
 
