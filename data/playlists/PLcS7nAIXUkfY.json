@@ -1,0 +1,109 @@
+{
+ "title": "CS 136 算法设计与数据抽象",
+ "videos": [
+  {
+   "id": "pZHjV-gy0wQ",
+   "title": "CS 136 算法设计与数据抽象 第1集"
+  },
+  {
+   "id": "TaYQXEchkMo",
+   "title": "CS136 EP02 Variables Are Locations: set!, Boxes, and Aliasing"
+  },
+  {
+   "id": "DZMKdkm2Pck",
+   "title": "CS136 EP03 Memoization and Private State"
+  },
+  {
+   "id": "QIsvfRhyQCk",
+   "title": "CS136 EP04 Pass by Value and Pointers"
+  },
+  {
+   "id": "zJjkRzfSdQk",
+   "title": "CS136 EP05 Arrays and Pointer Arithmetic"
+  },
+  {
+   "id": "VRU5_5WXeoE",
+   "title": "CS136 EP06 Stack and Heap: Variable Lifetimes"
+  },
+  {
+   "id": "Q-hoTW--iWg",
+   "title": "CS136 EP07: C Strings and Buffer Overflows"
+  },
+  {
+   "id": "qseU-4KLnvE",
+   "title": "CS136 EP08 Linked Lists and Hash Tables"
+  },
+  {
+   "id": "cHt_bUESwFA",
+   "title": "CS136 EP09 Dynamic Arrays and Amortized Analysis"
+  },
+  {
+   "id": "Q-Fbm65SpXg",
+   "title": "CS136 EP10: Interpreter with Storage"
+  },
+  {
+   "id": "Zase1o--xd8",
+   "title": "CS136 EP11 Tiny Imperative Language: Syntax and Semantics"
+  },
+  {
+   "id": "fQQdMoBvqEc",
+   "title": "CS136 EP12 Turning Output into Data: Where Do Monads Come From?"
+  },
+  {
+   "id": "x4tinB4sl60",
+   "title": "CS136 EP13 Hoare Logic: Proving a Loop"
+  },
+  {
+   "id": "MQoX8sPyypQ",
+   "title": "CS136 EP14 TM Toy Machine: Program Counter"
+  },
+  {
+   "id": "EIEA96jO-x4",
+   "title": "CS136 EP15 Assemblers: Labels and Two-Pass Scanning"
+  },
+  {
+   "id": "_GLLe3X2wkg",
+   "title": "CS136 EP16 编译器：把 while 翻成跳转"
+  },
+  {
+   "id": "VkQhaa1K-2o",
+   "title": "CS136 EP17 函数调用：返回地址、栈帧、尾调用"
+  },
+  {
+   "id": "KDP5ySX_jKE",
+   "title": "CS136 EP18 Building a Heap on a Machine"
+  },
+  {
+   "id": "salh676dGnQ",
+   "title": "CS136 EP19 MMIX I: Bits, Two's Complement, Encoding"
+  },
+  {
+   "id": "wHcbFH0wBbo",
+   "title": "CS136 EP20 MMIX Part 2: Register Programming and Printing"
+  },
+  {
+   "id": "SNCWNbeWfxg",
+   "title": "CS136 EP21 How Racket Values Look in Memory"
+  },
+  {
+   "id": "unltP-mj6WM",
+   "title": "CS136 EP22 Zipper: Navigating Immutable Structures"
+  },
+  {
+   "id": "rcslzd191tI",
+   "title": "CS136 EP23 Continuation-Passing Interpreter and Trampolining"
+  },
+  {
+   "id": "6UG-T_pTYgg",
+   "title": "CS136 EP24 Garbage Collection"
+  },
+  {
+   "id": "l9fiosji_l8",
+   "title": "CS136 EP25 call/cc 与 setjmp"
+  },
+  {
+   "id": "OLXup2DwUHo",
+   "title": "CS136 EP26 The Final Pieces of the C Puzzle"
+  }
+ ]
+}

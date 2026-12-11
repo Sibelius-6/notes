@@ -1,0 +1,69 @@
+{
+ "title": "MATH 135 数论与代数",
+ "videos": [
+  {
+   "id": "CQMTYO6atAY",
+   "title": "MATH135 EP01 数学归纳法：挖掉一格也能铺满"
+  },
+  {
+   "id": "JMQKwpHNzqo",
+   "title": "MATH135 EP02 辗转相除：从矩形里切正方形"
+  },
+  {
+   "id": "YWKwfH5el1g",
+   "title": "MATH135 EP03 素数：整数的原子"
+  },
+  {
+   "id": "CtR4ec8D07M",
+   "title": "MATH135 EP04 麦乐鸡定理：凑不出的最大数"
+  },
+  {
+   "id": "It8TL1-FA9I",
+   "title": "MATH135 EP05 模运算：钟表上的算术"
+  },
+  {
+   "id": "jap1v1cKfYA",
+   "title": "MATH135 EP06 费马小定理的两个证明"
+  },
+  {
+   "id": "Dz58xyGXi_8",
+   "title": "MATH135 EP07 中国剩余定理：物不知数"
+  },
+  {
+   "id": "_6IsARPdClM",
+   "title": "MATH135 EP08 威尔逊定理与原根"
+  },
+  {
+   "id": "6vHoxm-7nrk",
+   "title": "MATH135 EP09 二次互反律"
+  },
+  {
+   "id": "Fxx2eQBKZBM",
+   "title": "MATH135 EP10 费马二平方和定理"
+  },
+  {
+   "id": "Vbpl6OcAE0Y",
+   "title": "MATH135 EP11 高斯整数：复平面上的整点"
+  },
+  {
+   "id": "e2eezbmnPzw",
+   "title": "MATH135 EP12 RSA 公钥密码的数学"
+  },
+  {
+   "id": "mCMIyMsOUZs",
+   "title": "MATH135 EP13 Diffie–Hellman 密钥交换"
+  },
+  {
+   "id": "p079tMIgDZE",
+   "title": "MATH135 EP14 复数：乘法就是旋转"
+  },
+  {
+   "id": "BeXj0PXfUOA",
+   "title": "MATH135 EP15 代数基本定理：绕圈数证明"
+  },
+  {
+   "id": "P0xcPfpDZL8",
+   "title": "MATH135 EP16 康托：无穷也有大小"
+  }
+ ]
+}
